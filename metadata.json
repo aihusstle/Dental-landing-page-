@@ -1,0 +1,6 @@
+{
+  "name": "BrightSmile Dental Clinic",
+  "description": "Healthy Smile, Brighter Life — Expert dental care with the latest technology for a healthier, more confident smile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
