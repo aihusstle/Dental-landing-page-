@@ -1,0 +1,7 @@
+# Cache content-hashed Next.js assets for one year.
+ /_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Cache public image assets for one week.
+ /images/*
+  Cache-Control: public, max-age=604800
