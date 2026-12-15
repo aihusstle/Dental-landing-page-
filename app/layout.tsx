@@ -18,20 +18,20 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'BrightSmile Dental Clinic | Your Perfect Smile Awaits',
+  title: 'DentalCare | Your Perfect Smile, Our Priority',
   description:
-    'Healthy Smile, Brighter Life — Expert dental care with the latest technology for a healthier, more confident smile.',
+    'Healthy Smile, Better Life — Advanced dental care for a healthier, brighter smile.',
   openGraph: {
-    title: 'BrightSmile Dental Clinic | Your Perfect Smile Awaits',
+    title: 'DentalCare | Your Perfect Smile, Our Priority',
     description:
-      'Expert dental care with the latest technology for a healthier, more confident smile.',
+      'Advanced dental care for a healthier, brighter smile.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BrightSmile Dental Clinic | Your Perfect Smile Awaits',
+    title: 'DentalCare | Your Perfect Smile, Our Priority',
     description:
-      'Expert dental care with the latest technology for a healthier, more confident smile.',
+      'Advanced dental care for a healthier, brighter smile.',
   },
 };
 

@@ -8,8 +8,7 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: false,
   },
-  // Static export is suitable for this landing page and avoids a server runtime.
-  // Keep Next Image compatible with Cloudflare Pages static hosting.
+  // Standalone output for Node.js runtime compatibility.
   images: {
     unoptimized: true,
     remotePatterns: [
@@ -21,7 +20,7 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  output: 'export',
+  output: 'standalone',
   transpilePackages: ['motion'],
   webpack: (config, { dev }) => {
     // HMR is disabled in AI Studio via DISABLE_HMR env var.

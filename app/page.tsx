@@ -1,9 +1,9 @@
-import BrightSmileLanding from '@/components/BrightSmileLanding';
+import DentalCareLanding from '@/components/DentalCareLanding';
 
 export default function HomePage() {
   return (
     <main>
-      <BrightSmileLanding />
+      <DentalCareLanding />
     </main>
   );
 }
