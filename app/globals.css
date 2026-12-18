@@ -1,5 +1,5 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@theme inline { --font-display: var(--font-display), Georgia, serif; --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif; }
-html { scroll-behavior: smooth; } body { margin: 0; } ::selection { background: #cce9e5; color: #123653; }
+@theme inline { --font-display: var(--font-display-font), Georgia, serif; --font-sans: var(--font-sans-font), system-ui, -apple-system, sans-serif; }
+html { scroll-behavior: smooth; } body { margin: 0; font-family: var(--font-sans-font), system-ui, -apple-system, sans-serif; } ::selection { background: #cce9e5; color: #123653; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
