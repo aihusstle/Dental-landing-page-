@@ -1,5 +1,6 @@
 'use client';
 import Image from 'next/image';
+import type { ReactNode } from 'react';
 import {useState} from 'react';
 import {AnimatePresence,motion} from 'motion/react';
 import {ArrowRight,ArrowUpRight,BadgeCheck,ChevronDown,HeartPulse,Menu,MessageCircle,ShieldCheck,Sparkles,Stethoscope,X,Smile,ScanFace,Phone,MapPin,Instagram} from 'lucide-react';
@@ -27,7 +28,7 @@ const wa=process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g,'')||'';
 const clinicPhone=process.env.NEXT_PUBLIC_CLINIC_PHONE||'';
 const address=process.env.NEXT_PUBLIC_CLINIC_ADDRESS||'';
 const instagram=process.env.NEXT_PUBLIC_INSTAGRAM_URL||'';
-function WhatsApp({children,message='Hello, I would like to request a dental appointment.',className=''}:{children:React.ReactNode;message?:string;className?:string}){
+function WhatsApp({children,message='Hello, I would like to request a dental appointment.',className=''}:{children:ReactNode;message?:string;className?:string}){
  return <a className={className} href={wa?'https://wa.me/'+wa+'?text='+encodeURIComponent(message):'#contact'} target={wa?'_blank':undefined} rel={wa?'noreferrer':undefined}>{children}</a>;
 }
 export default function DentalCareLanding(){
