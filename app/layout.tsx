@@ -1,52 +1,7 @@
 import type { Metadata } from 'next';
 import { Playfair_Display, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
-
-const playfairDisplay = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['600', '700'],
-  style: ['normal', 'italic'],
-  variable: '--font-display',
-  display: 'swap',
-});
-
-const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-sans',
-  display: 'swap',
-});
-
-export const metadata: Metadata = {
-  title: 'DentalCare | Your Perfect Smile, Our Priority',
-  description:
-    'Healthy Smile, Better Life — Advanced dental care for a healthier, brighter smile.',
-  openGraph: {
-    title: 'DentalCare | Your Perfect Smile, Our Priority',
-    description:
-      'Advanced dental care for a healthier, brighter smile.',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'DentalCare | Your Perfect Smile, Our Priority',
-    description:
-      'Advanced dental care for a healthier, brighter smile.',
-  },
-};
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <html
-      lang="en"
-      className={`${playfairDisplay.variable} ${plusJakartaSans.variable} scroll-smooth`}
-    >
-      <body
-        suppressHydrationWarning
-        className="font-sans antialiased bg-[#EBF2FA] text-[#0F2442] selection:bg-[#0066CC]/15 selection:text-[#0052CC]"
-      >
-        {children}
-      </body>
-    </html>
-  );
-}
+const display=Playfair_Display({subsets:['latin'],weight:['500','600','700'],variable:'--font-display',display:'swap'});
+const sans=Plus_Jakarta_Sans({subsets:['latin'],weight:['400','500','600','700'],variable:'--font-sans',display:'swap'});
+export const metadata:Metadata={title:'DentalCare | Thoughtful Dental Care',description:'Modern dental care with a personal touch. Explore treatment options and request an appointment.',metadataBase:process.env.NEXT_PUBLIC_SITE_URL?new URL(process.env.NEXT_PUBLIC_SITE_URL):undefined,openGraph:{title:'DentalCare | Thoughtful Dental Care',description:'Modern dental care with a personal touch.',type:'website'}};
+export default function RootLayout({children}:{children:React.React.ReactNode}){return <html lang="en" className={`${display.variable} ${sans.variable}`}><body className="antialiased">{children}</body></html>}
